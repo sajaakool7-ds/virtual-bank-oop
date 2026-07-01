@@ -9,7 +9,7 @@ This project demonstrates core OOP concepts:
 - Abstraction: the user interacts through simple methods (deposit, withdraw, transfer...)
   without needing to know how they are implemented internally.
 
-Author: <your name here>
+Author: <Saja Akool>
 """
 
 
